@@ -13,6 +13,7 @@ never a fabricated result). Format loosely follows [Keep a Changelog](https://ke
   decline being schedule.
 - **2024 SP+ rank is 33rd, not 34th.** Oklahoma and Auburn are tied and the source changed their order. Ties now share a rank.
 - **Prediction P6 is a miss.** Jaxon Willits was the Most Outstanding Player. P7 is half met before the bowl.
+- **Fixed the explorer tables**, whose headers didn't line up with their columns.
 - **The weekly source check keeps one issue open** and closes it when the checks pass. It used to open a new one every week.
 - **Removed from the repo:** the text of three university media guides, and launch notes that weren't part of the analysis.
 - **Rewrote the README and case study** to lead with the football findings.
