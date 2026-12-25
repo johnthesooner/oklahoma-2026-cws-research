@@ -167,7 +167,7 @@ def main() -> int:
     out += [f"- **Schedule got harder:** ESPN strength-of-schedule rank moved from a mean of #{big3.sos_rank.mean():.0f} (2021-23) to #{sec.sos_rank.mean():.0f} (2024-25), "
             f"and the share of games against AP-ranked opponents went from {gb.ranked_opp.mean()*100:.0f}% to {gs.ranked_opp.mean()*100:.0f}%. [ESTIMATED from REPORTED ranks]",
             f"- **Raw margin fell {abs(d_m):.1f} pts/G** ({gb.margin.mean():+.1f} → {gs.margin.mean():+.1f}); **opponent-adjusted strength (FPI) fell only {abs(d_fpi):.1f} pts** "
-            f"({big3.fpi.mean():.1f} → {sec.fpi.mean():.1f}). Roughly {max(0, 1 - abs(d_fpi)/abs(d_m))*100:.0f}% of the raw-margin drop is schedule, not team. [ESTIMATED]",
+            f"({big3.fpi.mean():.1f} → {sec.fpi.mean():.1f}). That points to a harder schedule as part of the drop, but two SEC seasons can't say how much (Q8). [ESTIMATED]",
             f"- **2024 vs 2025 are different teams:** FPI {float(sr[sr.season==2024].fpi.iloc[0]):.1f} → {float(sr[sr.season==2025].fpi.iloc[0]):.1f}; SP+ #{int(sr[sr.season==2024].sp_rank.iloc[0])} → #{int(sr[sr.season==2025].sp_rank.iloc[0])}; "
             f"record 6-7 → 10-3 with a CFP berth against a top-15 schedule. The 2025 rebound survives schedule adjustment; the 2024 collapse was real (SP+ offense #76).",
             ""]

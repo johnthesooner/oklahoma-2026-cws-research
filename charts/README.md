@@ -13,7 +13,7 @@ Builds are **reproducible** — identical inputs produce byte-identical PNGs (ve
 | File | Chart | Key takeaway |
 |---|---|---|
 | `01_ranking_trajectory.png` | National ranking over the season | Fell out of the Top 25 entering the NCAAs |
-| `02_postseason_scores.png` | OU vs. opponent runs, all 12 postseason games | 10–1 in the NCAA Tournament |
+| `02_postseason_scores.png` | OU vs. opponent runs, all 14 postseason games | 11–2 in the NCAA Tournament |
 | `03_power_surge.png` | HR/game, regular season vs. postseason | Rate ~doubled *(ESTIMATED)* |
 | `04_ou_vs_opponents.png` | Team AVG/OBP/SLG + opp AVG | Out-hit and out-pitched its schedule |
 | `05_hr_leaders.png` | Individual HR leaders | Lachance (18), Brock (13) |

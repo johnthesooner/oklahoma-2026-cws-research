@@ -32,6 +32,6 @@ One pass, ~15 minutes:
 
 ## Provenance
 
-No content is recalled from model memory (the 2026 postseason post-dates the training cutoff); everything was pulled live and cited. Full source list: `../sources/source_log.md`.
+Every figure was collected from a live source and cited. Full source list: `../sources/source_log.md`.
 
 - `APPENDIX_FULL_ANALYSIS.md` — the complete 19,000-word working analysis, preserved unedited. The main report is the 2,500-word version that answers the question.

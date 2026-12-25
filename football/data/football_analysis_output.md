@@ -43,7 +43,7 @@ _Venables era n=4 seasons — small-sample warning applies to every Venables row
 | 2021 | Riley | 11-2 | 7-2 | +13.3 | 10 | 13 | 5 | 40 | 9.5 | +1.5 |
 | 2022 | Venables | 6-7 | 3-6 | +2.9 | NR | 19 | 23 | 32 | 7.2 | -1.2 |
 | 2023 | Venables | 10-3 | 7-2 | +18.2 | 15 | 13 | 9 | 50 | 10.4 | -0.4 |
-| 2024 | Venables | 6-7 | 2-6 | +2.5 | NR | 34 | 30 | 9 | 7.3 | -1.3 |
+| 2024 | Venables | 6-7 | 2-6 | +2.5 | NR | 33 | 30 | 9 | 7.3 | -1.3 |
 | 2025 | Venables | 10-3 | 6-2 | +10.8 | 13 | 14 | 15 | 14 | 10.1 | -0.1 |
 
 ## Q2 — Efficiency by era (SP+ and ESPN efficiency ranks; 2005-2025 only)
@@ -54,7 +54,7 @@ _SP+ = Connelly's opponent- and tempo-adjusted rating (Football Outsiders archiv
 |---|---|---|---|---|---|---|---|---|
 | Stoops | 12 | 8.8 | 15.0 | 17.3 | 20.2 | 14.9 | #2 (2007) | #21 (2013) |
 | Riley | 5 | 7.2 | 2.2 | 49.4 | 3.6 | 47.6 | #4 (2018) | #13 (2021) |
-| Venables | 4 | 20.0 | 36.8 | 29.8 | 45.5 | 20.2 | #13 (2023) | #34 (2024) |
+| Venables | 4 | 19.8 | 36.8 | 29.8 | 45.5 | 20.2 | #13 (2023) | #33 (2024) |
 
 - **Riley offense:** SP+ offense ranks #1, #1, #3, #3, #3 (2017-21) — three straight #1s; ESPN offense-efficiency ranks #1, #1, #4, #8, #4.
 - **Riley defense:** SP+ defense ranks #43, #84, #48, #15, #57 — the 2018 unit (#84) is the worst of any OU season in the window.
@@ -66,13 +66,13 @@ _SP+ = Connelly's opponent- and tempo-adjusted rating (Football Outsiders archiv
 | Window | n | Record | Conf | Margin/G | ESPN SOS rk (mean) | Games vs ranked | vs ranked | FPI (mean) | SP+ rk (mean) | SP+ off / def rk |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Big 12 2021-23 | 3 | 27-12 (0.692) | 17-10 | +11.5 | 41 | 26% | 5-5 (0.500) | 16.1 | 15.0 | 8 / 52 |
-| SEC 2024-25 | 2 | 16-10 (0.615) | 8-8 | +6.6 | 12 | 46% | 6-6 (0.500) | 13.2 | 24.0 | 64 / 10 |
-| SEC 2024 only | 1 | 6-7 (0.462) | 2-6 | +2.5 | 9 | 38% | 1-4 (0.200) | 10.4 | 34.0 | 76 / 17 |
+| SEC 2024-25 | 2 | 16-10 (0.615) | 8-8 | +6.6 | 12 | 46% | 6-6 (0.500) | 13.2 | 23.5 | 64 / 10 |
+| SEC 2024 only | 1 | 6-7 (0.462) | 2-6 | +2.5 | 9 | 38% | 1-4 (0.200) | 10.4 | 33.0 | 76 / 17 |
 | SEC 2025 only | 1 | 10-3 (0.769) | 6-2 | +10.8 | 14 | 54% | 5-2 (0.714) | 15.9 | 14.0 | 51 / 4 |
 
 - **Schedule got harder:** ESPN strength-of-schedule rank moved from a mean of #41 (2021-23) to #12 (2024-25), and the share of games against AP-ranked opponents went from 26% to 46%. [ESTIMATED from REPORTED ranks]
-- **Raw margin fell 4.8 pts/G** (+11.5 → +6.6); **opponent-adjusted strength (FPI) fell only 2.9 pts** (16.1 → 13.2). Roughly 40% of the raw-margin drop is schedule, not team. [ESTIMATED]
-- **2024 vs 2025 are different teams:** FPI 10.4 → 15.9; SP+ #34 → #14; record 6-7 → 10-3 with a CFP berth against a top-15 schedule. The 2025 rebound survives schedule adjustment; the 2024 collapse was real (SP+ offense #76).
+- **Raw margin fell 4.8 pts/G** (+11.5 → +6.6); **opponent-adjusted strength (FPI) fell only 2.9 pts** (16.1 → 13.2). That points to a harder schedule as part of the drop, but two SEC seasons can't say how much (Q8). [ESTIMATED]
+- **2024 vs 2025 are different teams:** FPI 10.4 → 15.9; SP+ #33 → #14; record 6-7 → 10-3 with a CFP berth against a top-15 schedule. The 2025 rebound survives schedule adjustment; the 2024 collapse was real (SP+ offense #76).
 
 ## Q4 — Game-level drivers (limited to fallback data)
 
@@ -112,8 +112,8 @@ Win rate by (ranked opponent × home site), all eras:
 
 | Lag | n (win%) | r(class rank, win%) | p | n (SP+) | r(class rank, SP+ rank) | p |
 |---|---|---|---|---|---|---|
-| 2 yr | 22 | -0.05 (R²=0.00) | 0.809 | 21 | -0.05 (R²=0.00) | 0.827 |
-| 3 yr | 21 | +0.27 (R²=0.07) | 0.237 | 21 | -0.12 (R²=0.02) | 0.590 |
+| 2 yr | 22 | -0.05 (R²=0.00) | 0.809 | 21 | -0.05 (R²=0.00) | 0.833 |
+| 3 yr | 21 | +0.27 (R²=0.07) | 0.237 | 21 | -0.13 (R²=0.02) | 0.583 |
 
 Fit (lag 3): win% = 0.683 +0.0076 × class rank (R² = 0.07, n = 21). Residual = actual − predicted win%:
 

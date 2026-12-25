@@ -78,9 +78,9 @@ for i, r in enumerate(g.itertuples()):
 ax.set_xticks(x)
 ax.set_xticklabels(lbl, fontsize=8)
 ax.set_ylabel("Runs")
-ax.set_title("Oklahoma 2026 Postseason, Game by Game (10-1 in NCAA Tourney; 10-2 incl. SEC Tourney)")
+ax.set_title("Oklahoma 2026 Postseason, Game by Game (11-2 in the NCAA Tournament)")
 ax.legend()
-footer(fig, "Source: ESPN / NCAA.com box scores. SEC Tourney loss to LSU (5/19) included. CWS Finals G2 not yet played. [CONFIRMED]")
+footer(fig, "Source: ESPN / NCAA.com box scores. Includes the SEC Tournament loss to LSU (5/19), which is not part of the 11-2. [CONFIRMED]")
 fig.savefig(OUT / "02_postseason_scores.png")
 plt.close(fig)
 

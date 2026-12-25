@@ -127,12 +127,15 @@ def sp_modern(season: int, refresh: bool) -> dict:
     if gaps:
         raise RuntimeError(f"{season}: puntandrally list is missing rank(s) {gaps} — parser dropped a team")
     ou = next(t for t in teams if t[1] == "Oklahoma")
+    # The page prints ties in an arbitrary order that can change: in 2024 Oklahoma and Auburn
+    # are both 9.5, and they swapped places in November 2026. Rank ties the same way as below.
+    overall_rank = 1 + sum(1 for t in teams if t[2] > ou[2])
     # Standard competition ranking: 1 + the number of teams strictly better.
     off_rank = 1 + sum(1 for t in teams if t[3] > ou[3])   # higher offense rating = better
     def_rank = 1 + sum(1 for t in teams if t[4] < ou[4])   # lower defense rating = better
     off_tie = [t[1] for t in teams if t[3] == ou[3] and t[1] != "Oklahoma"]
     def_tie = [t[1] for t in teams if t[4] == ou[4] and t[1] != "Oklahoma"]
-    return {"sp_rating": ou[2], "sp_rank": ou[0], "sp_off": ou[3], "sp_off_rank": off_rank,
+    return {"sp_rating": ou[2], "sp_rank": overall_rank, "sp_off": ou[3], "sp_off_rank": off_rank,
             "sp_def": ou[4], "sp_def_rank": def_rank, "sp_sos_rank": "",
             "_n": len(teams), "_off_tie": off_tie, "_def_tie": def_tie}
 

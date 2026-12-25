@@ -4,6 +4,20 @@ All notable changes to this research package. Versions are git tags; the project
 follows a research-iteration cadence (each release adds a verified analysis layer,
 never a fabricated result). Format loosely follows [Keep a Changelog](https://keepachangelog.com).
 
+## [Unreleased] — 2026-12-25
+- **Updated 2026.** The tracker had stopped at 19 September. It now has all 12 regular-season results (8-4), each agreed by
+  ESPN and the season article. The updater failed on scores typed with unusual dashes and dated the January bowl to 2026.
+- **Corrected the baseball tournament record** from 10–1 to 11–2 on the site, README and chart. The old figure predated
+  the last two games.
+- **Removed two numbers the data can't support:** the 55/35/10 split of why Oklahoma won, and "about 40%" of the football
+  decline being schedule.
+- **2024 SP+ rank is 33rd, not 34th.** Oklahoma and Auburn are tied and the source changed their order. Ties now share a rank.
+- **Prediction P6 is a miss.** Jaxon Willits was the Most Outstanding Player. P7 is half met before the bowl.
+- **Fixed the explorer tables**, whose headers didn't line up with their columns.
+- **The weekly source check keeps one issue open** and closes it when the checks pass. It used to open a new one every week.
+- **Removed from the repo:** the text of three university media guides, and launch notes that weren't part of the analysis.
+- **Rewrote the README and case study** to lead with the football findings.
+
 ## [v1.11-explorer] — 2026-09-08
 - **Added `site/explore.html`**, an interactive explorer over the dbt marts: filter seasons by era,
   conference, season type and win floor; sort any column; click any season to drill down to its games;

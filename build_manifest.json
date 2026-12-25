@@ -2,79 +2,79 @@
   "chart_count": 25,
   "charts": {
     "01_ranking_trajectory.png": {
-      "sha256": "72571c4556fffbf7df8897f9e9c7bbee467991eb93133aebb5d50d2055291613"
+      "sha256": "9908fad48850d9fbf322772d8f65a2bf7e67983bba31cecd9c481d36bd85a864"
     },
     "02_postseason_scores.png": {
-      "sha256": "41659f24d528ae2b0985f9372dbb40f512b949e9fa57117de561e93cf1f47854"
+      "sha256": "9b755000a4cd01b69f5b4ddf3b561582ae5c2809254e69955ae65ba0a3f65ba5"
     },
     "03_power_surge.png": {
-      "sha256": "a16ff03d09253e2582e8751c7b0eb4899c33fb4e6729c564873deef63d4211a2"
+      "sha256": "31aa52fcabff8e313a7987174e55cea0f24331a28608901b3f545c726af8ce83"
     },
     "04_ou_vs_opponents.png": {
-      "sha256": "886b9fb00f4858ebca656e87f07908e51aad7a75282e961cc9ba44b3273fe267"
+      "sha256": "cba798fd01e58ebc42f1f06ff5666cb8d92267991b8f0d9840f25c14b5326138"
     },
     "05_hr_leaders.png": {
-      "sha256": "d19033582f4961ae1d4eebb566cbb287bfe2e4c949357ab0a74292d5f886b6c4"
+      "sha256": "a5689515a104820ed173d00a3850164949e5a5d84fc51fbf5fcbd60cda47f3ba"
     },
     "06_ops_leaders.png": {
-      "sha256": "b84e18b0d0cec384e9890d34d8cb25f6ad3b808845b59e8e1d0288cc6cf2e72c"
+      "sha256": "231e7adc857b6b2a092057c67b0f30884bbc2538ab2344b7175047bf120f0ffe"
     },
     "07_pitching_staff.png": {
-      "sha256": "6fd9e80b14c0da9eae51ac5a326554eb6554c1f238f2f84e2e2ab7e3f7f18e7d"
+      "sha256": "b47600e06592aeae20b1be2065bcf676ff7ad7e5c230b5c97bd50a92dd62aaca"
     },
     "08_cws_opponent_compare.png": {
-      "sha256": "1aef459b9b3533f3c6dd9b3a7cb12c9a2013c89a36f80e859c7678723c737f11"
+      "sha256": "44b98d341d7d15ceaa676cc3e50e3e9c0eaa13fb71c06ae42860722253871a4d"
     },
     "09_margin_of_victory.png": {
-      "sha256": "fbc71ca1a0a23fd2be79b9f311540d8e8472b129b5f9b20b30e567367413f792"
+      "sha256": "3496a02b05e20f64948fd3ed2945d0cc866c513c1f5de8fb3e34e5a1a278b278"
     },
     "10_stolen_bases.png": {
-      "sha256": "229f060fd3e2b730c9f2f507139b62a218c472c0be9c0e5e83bc6f703e807bc1"
+      "sha256": "7f354783c878e70fe77f58c6d124c9ac74ecabf71892f91cedaf539e09db4e59"
     },
     "11_hr_era_timeline.png": {
-      "sha256": "548b0080adc0c3fb85c447fdc53bf21b07732be2271f19fa035cd87bb92523f6"
+      "sha256": "e2e7096690e7004b4f6e4f2e07eb71d2efe347ef12da792ee21a58ba68622ad8"
     },
     "12_radar_vs_champion.png": {
-      "sha256": "77b495d79c00787ddd1b741f863b6e2a01c313fceb56a358fe4ba8e9593f0925"
+      "sha256": "637025625c67715e2a0198572af5edbcfa4040294aa61dff0031e74af5fad490"
     },
     "13_similarity_ranking.png": {
-      "sha256": "6a7498713060bea2957642db5e59ac13fdd8602f67bcd720d46144548f61306a"
+      "sha256": "116e9a2aeac2f205aae90a3d168baaf6594da4c57294af994f66b8993dbf9497"
     },
     "14_strength_composite.png": {
-      "sha256": "6909b8a57759581973739ab3fb08de2ae6caf8429e8629f7471aeeb744855235"
+      "sha256": "3f5990177ef5b98f307c924d7298200101703ea2821fad7fb8c0bbc670de9119"
     },
     "15_ou_zscores.png": {
-      "sha256": "6f159ac42aaa36692ba823dde2d888d4c425e2dbae2d2c81d74c85ac056a4b34"
+      "sha256": "609cc4709aac8482c3ea24898403a45bbdfdd4b2db1168e1ba1b0e0457aacbc3"
     },
     "16_monthly_splits.png": {
-      "sha256": "1118406c5087f2c4fe702765a8e93ac4735bb0d5a3ad406d4c8b36ae32bc516e"
+      "sha256": "dab183d2e81c1e94a7c26cd5e7c3abdd4ca021dc644d3acdac226952bfe2d51f"
     },
     "17_ratings_comparison.png": {
-      "sha256": "5ea4b2de280182c87587bbf39f24617bed3b172bc9260c47456cf17cb0924492"
+      "sha256": "903c7eee38806d306edac39e8b546353b7fafe2ee794af75ccd66b163cf60b1c"
     },
     "18_betting_futures.png": {
-      "sha256": "f6252f639dcca7f5a83376a492227f8d5cb750201d2a851bcc7afdd37493cc90"
+      "sha256": "f95afdd05181b8b185082edd84dd9211ee52070d223dd3a9fb5b83a0dbb951c7"
     },
     "19_pca_field.png": {
-      "sha256": "93d14a5581784ce7d8836246626d26dd1c77925213e8bcf230b53f968675bf44"
+      "sha256": "7a22885e1438c6e9b47b14f1bbccb85e139da2e30f43aff6c811b5fafdaffc29"
     },
     "20_champ_separation.png": {
-      "sha256": "7a380a3df540be2da8190cda3a0ebc8a1b4763f1db48ad00177979e94b6d6329"
+      "sha256": "7925d3183f0fb72633cd42571cd82150a9e71ca865c2562b9b44442d04c862d6"
     },
     "21_title_probability.png": {
-      "sha256": "ed6caf283c2988f1cb6bdbc746c6830a2c28e02be02b2155ddc0e95d56991808"
+      "sha256": "1e711a223a7e6c8854f52f11dc7da227e440785404199e13615a2b358a211f52"
     },
     "22_monte_carlo_finals.png": {
-      "sha256": "d7a2c715ec00e17fe01676d33e5155bcd68d6ad62c3c82075d897d777fc4a589"
+      "sha256": "75bbf33d8fc4006eb3fa883f40a88001c9d6bfbf5d0fbc2d55217c30abce07ee"
     },
     "23_opponent_tiers.png": {
-      "sha256": "f58900608ef1ce9e63b960888d40270561506631bbf0bc6a3a6628605eb0ef10"
+      "sha256": "c4f71c27d0b3666699d0bf2ab7d14d8dc2784893ed18b240fb028e3b892f6b77"
     },
     "24_luck_battery.png": {
-      "sha256": "108e1a85c253adaeb411e0b2ac0899019352869a6ac035cb31f7a41d56e13e15"
+      "sha256": "ba9c3db03f4cab2f465a2429561f00758303ee45fcf345299afa700874fd6c6a"
     },
     "25_betting_calibration.png": {
-      "sha256": "3062ebae8ba49e1edf006a23fbadaa619924ef3e66a11f93fb03d35d031ecc55"
+      "sha256": "4dabdbff66589dec78f9ca02eedfd24a9fb8d8af46cbc2d2f598bff5fe8d89e4"
     }
   },
   "dataset_count": 28,
@@ -153,7 +153,7 @@
     },
     "predictions_ledger.csv": {
       "data_rows": 7,
-      "sha256": "9359bd169eb092a5f0543086e56108b9669c2d9b8d65f526c223b27e870bb9a7"
+      "sha256": "b188ce145b1bbf7b5f58c31bd1d143b41848faf2950143930603ee86bf3f6c5b"
     },
     "ratings.csv": {
       "data_rows": 14,

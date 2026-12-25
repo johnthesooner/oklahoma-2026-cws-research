@@ -50,8 +50,9 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 OUT = DATA / "season_2026_tracker.csv"
 SEASON = 2026
-ESPN = ("https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/201/"
-        f"schedule?season={SEASON}&seasontype=2")
+# seasontype 2 is the regular season, 3 the bowl and playoff games
+ESPN = [("https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/201/"
+         f"schedule?season={SEASON}&seasontype={kind}") for kind in (2, 3)]
 WIKI = (f"https://en.wikipedia.org/w/index.php?title={SEASON}_Oklahoma_Sooners_football_team"
         "&action=raw")
 WIKI_URL = f"https://en.wikipedia.org/wiki/{SEASON}_Oklahoma_Sooners_football_team"
@@ -77,9 +78,8 @@ def get(url: str) -> str:
 
 def espn_rows() -> dict[str, dict]:
     import json
-    d = json.loads(get(ESPN))
     out = {}
-    for ev in d.get("events", []):
+    for ev in [ev for url in ESPN for ev in json.loads(get(url)).get("events", [])]:
         c = ev["competitions"][0]
         st = c.get("status", {}).get("type", {})
         ou = next(x for x in c["competitors"] if x["team"]["id"] == "201")
@@ -123,24 +123,38 @@ def espn_rows() -> dict[str, dict]:
     return out
 
 
-def wiki_rows() -> dict[str, dict]:
-    txt = get(WIKI)
+def parse_wiki_date(text: str) -> str | None:
+    """'September 12' or 'January 2, 2027' -> ISO date. A bowl game carries its own year."""
+    m = re.match(r"([A-Z][a-z]+)\s+(\d{1,2})(?:,\s*(\d{4}))?", text)
+    if not m or m.group(1) not in MONTHS:
+        return None
+    month = MONTHS[m.group(1)]
+    year = int(m.group(3)) if m.group(3) else SEASON + (month == 1)
+    return f"{year:04d}-{month:02d}-{int(m.group(2)):02d}"
+
+
+def parse_wiki_score(text: str) -> tuple[int, int] | None:
+    """Winner-first score. Editors separate the numbers with several different dashes."""
+    m = re.match(r"(\d+)\s*[-\u2010-\u2015\u2212]\s*(\d+)", text)
+    return (int(m.group(1)), int(m.group(2))) if m else None
+
+
+def wiki_rows(txt: str | None = None) -> dict[str, dict]:
+    txt = get(WIKI) if txt is None else txt
     out = {}
     for m in re.finditer(r"\{\{CFB Schedule Entry(.*?)\n\}\}", txt, flags=re.S | re.I):
         f = split_params("|" + m.group(1))
         clean = strip_markup
 
-        dm = re.match(r"([A-Z][a-z]+)\s+(\d{1,2})", clean(f.get("date", "")))
-        if not dm or dm.group(1) not in MONTHS:
+        date = parse_wiki_date(clean(f.get("date", "")))
+        if date is None:
             continue
-        date = f"{SEASON:04d}-{MONTHS[dm.group(1)]:02d}-{int(dm.group(2)):02d}"
-        score = clean(f.get("score", "")).replace("–", "-").replace("−", "-")
-        sm = re.match(r"(\d+)\s*-\s*(\d+)", score)
+        sm = parse_wiki_score(clean(f.get("score", "")))
         wl = clean(f.get("w/l", "")).lower()
         row = {"opponent_wiki": clean(f.get("opponent", "")), "ou_rank": clean(f.get("rank", "")),
                "opp_rank_wiki": clean(f.get("opprank", "")), "result": "", "ou_pts": "", "opp_pts": ""}
         if sm and wl:
-            a, b = int(sm.group(1)), int(sm.group(2))
+            a, b = sm
             won = wl.startswith("w")
             # the template's score is winner-first and carries no team labels
             row.update(result="W" if won else "L",

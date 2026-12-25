@@ -8,7 +8,7 @@ Self-contained module answering: **how has OU football evolved across the Stoops
 
 - Eras: **190-48 / 56-10 / 32-20**. The only two losing seasons since 1999 are 2022 and 2024, both followed by 10-3.
 - **The units swapped:** Riley ran #1/#1/#3/#3/#3 SP+ offenses over defenses ranked #43, #84, #48, #15, #57 (four of five #43 or worse; 2020 the exception); Venables rebuilt the defense #65 → #4 while the offense fell to #76 (2024) and #51 (2025). *[REPORTED]*
-- **SEC move:** schedule rank #41 → #12 — established. The margin decomposition is not: the 4.8-point raw drop has a bootstrap interval of −15.7 to +6.0, so the widely quotable "~40% schedule" is **directional only**. 2025 (SP+ #14, 5-2 vs ranked, CFP) rebounded to the Big 12 baseline.
+- **SEC move:** schedule rank #41 → #12 — established. How much of the 4.8-point margin drop it explains is not: that drop has a bootstrap interval of −15.7 to +6.0. 2025 (SP+ #14, 5-2 vs ranked, CFP) rebounded to the Big 12 baseline.
 - **Recruiting explains ~nothing** inside OU's #3–#19 class band (R² ≤ 0.07).
 - **Luck:** Riley +6.3 Pythagorean wins, about +1.3 a season (20-7 in one-score games), Venables −3.0 (9-10, 0-4 in bowls/CFP, 8-8 after a loss) *[ESTIMATED]* — both signs robust to exponent 2.0–3.0 and thresholds 3–10; the Stoops-era total is exponent-dependent and not interpreted.
 - **EPA corroboration:** play-level EPA (2021-2025) reproduces the unit swap independently of SP+ and ESPN — offense #3 → #100, defense #81 → #6 across the Riley-to-Venables handover.
@@ -66,4 +66,4 @@ runs `validate_football.py` → `analyze_football.py`. Tests: `make test`. Secon
 | `rivalry_football.csv` | 53 | Red River (28, incl. 2018 CCG) + Bedlam (25) |
 | `coaches_football.csv` | 3 | Stoops / Riley / Venables records, titles, CFP |
 | `epa_football.csv` | 5 | 2021-25 offense/defense EPA per play and success rate, national ranks, raw and garbage-time-filtered |
-| `season_2026_tracker.csv` | 12 | 2026 schedule: 1 FINAL, 11 PENDING (never aggregated) |
+| `season_2026_tracker.csv` | 13 | 2026: 12 regular-season results (8-4), bowl pending (never aggregated) |

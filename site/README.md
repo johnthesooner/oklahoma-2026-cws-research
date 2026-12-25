@@ -6,7 +6,7 @@ it runs from the filesystem and deploys as-is to GitHub Pages.
 
 ```
 site/
-├── index.html        # the landing page (8 sections + embedded interactive title wall)
+├── index.html        # the landing page (7 sections + embedded interactive title wall)
 ├── styles.css        # all styling (responsive, mobile-first breakpoints)
 ├── build_site.py     # copies + optimizes curated charts into assets/ (deterministic)
 └── assets/           # web-optimized images used by the page (generated)
@@ -20,7 +20,6 @@ site/
 5. What the project demonstrates — for a data/analytics audience.
 6. Selected-charts gallery.
 7. Portfolio case-study summary.
-8. Launch copy (GitHub, LinkedIn, X, Reddit, email pitch) with copy buttons.
 
 ## Preview locally
 ```bash

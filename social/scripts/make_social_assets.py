@@ -3,10 +3,10 @@
 make_social_assets.py — generate social-ready visualizations of OU's national-title
 data, sized to platform specs, from championships/data/ou_all_championships.csv.
 
-Implements the SOCIAL_VIZ_PLAYBOOK: one-number hero cards, a surprising-stat split,
+Makes one-number hero cards, a surprising-stat split,
 the title wall, a decade chart, a coaches chart, a CTA slide (a 6-slide carousel),
 plus an animated cumulative-title GIF. Exact pixels = figsize(in) x dpi (dpi=100):
-  portrait 1080x1350 (4:5) · square 1080x1080 (1:1) · video-safe handled in playbook.
+  portrait 1080x1350 (4:5) · square 1080x1080 (1:1) · 
 Deterministic, no fabrication, no team logos/photos (school colors + factual data only).
 Outputs -> social/out/.
 """
