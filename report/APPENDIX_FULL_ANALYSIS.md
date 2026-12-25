@@ -2,6 +2,10 @@
 > collection, modelling and self-correction — kept because the reasoning trail matters. The report that
 > answers the question is [`OKLAHOMA_2026_CWS_RESEARCH_REPORT.md`](OKLAHOMA_2026_CWS_RESEARCH_REPORT.md);
 > start there. Section headings below are phases of the work rather than of the argument.
+>
+> **Some figures here were overtaken by events.** Most of this was written after Finals Game 1, so it gives the NCAA
+> Tournament record as 10–1. The final record was 11–2. The 55/35/10 split was a judgement, not a measurement, and
+> the main report no longer uses it.
 
 ---
 

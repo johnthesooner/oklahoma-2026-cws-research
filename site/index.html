@@ -91,8 +91,8 @@
   <div class="grid cols2" style="margin-top:18px">
     <div>
       <p>Oklahoma finished <b>14–16 in the SEC</b> (11th place), unranked and unseeded — then won the national championship, going <b>43–23</b> overall and beating the No. 2, No. 7, and No. 3 national seeds on the way to a <b>13–2 Game 3</b> title win over North Carolina.</p>
-      <p>The record was a <b>mask</b>: OU played the <b>No. 2 strength of schedule</b> in the country, a <b>.391 team OBP</b>, and a postseason <b>power surge</b> (home-run rate roughly doubled). The thesis was never "lucky" — it was "underrated."</p>
-      <p><b>The honest part:</b> before Game 3, the project's own model made OU a <b>slight underdog (~46%)</b>. OU won anyway. We logged that as a <b>miss</b> rather than quietly deleting it — a well-calibrated 46% is supposed to win ~46% of the time, and the title is exactly the high-variance outcome the survivorship model says the regular season can't predict. The miss is the point: it shows the numbers weren't reverse-engineered to look smart.</p>
+      <p>The record was a <b>mask</b>: OU played the <b>No. 2 strength of schedule</b> in the country, a <b>.391 team OBP</b>, and a postseason <b>power surge</b> (home-run rate roughly doubled, estimated). Over the full season it was only 19–17 against tournament teams, so the title took both a better team than the record showed and a hot three weeks.</p>
+      <p><b>The honest part:</b> before Game 3, the project's own model made OU a <b>slight underdog (~46%)</b>, and ratings and betting odds had it at 41–44%. OU won anyway. The prediction is logged as a <b>miss</b>. One game can't show whether a 46% estimate was a good one.</p>
     </div>
     <figure>
       <img src="assets/bb_ranking.png" alt="Oklahoma fell out of every Top 25 entering the NCAA Tournament, then re-emerged in Omaha">
@@ -102,11 +102,11 @@
   <div class="grid cols2" style="margin-top:22px">
     <figure>
       <img src="assets/bb_postseason.png" alt="Oklahoma postseason scores, winning by an average margin of about six runs">
-      <figcaption>10–1 in the NCAA Tournament proper; wins by an average of ~+6 runs.</figcaption>
+      <figcaption>11–2 in the NCAA Tournament, outscoring opponents 118–53.</figcaption>
     </figure>
     <figure>
       <img src="assets/bb_montecarlo.png" alt="Monte Carlo finals simulation showing Oklahoma as a slight underdog in Game 3">
-      <figcaption>The model had OU ≈46% in the decider. OU won it 13–2 — the calibrated miss, logged in the prediction ledger.</figcaption>
+      <figcaption>The model had OU ≈46% in the decider. OU won it 13–2. The miss is logged in the prediction ledger.</figcaption>
     </figure>
   </div>
 </div></section>
@@ -146,14 +146,12 @@
     <div>
       <p>Three eras, 356 games: <b>Stoops 190–48</b>, <b>Riley 56–10</b>, <b>Venables 32–20</b>. OU's only two losing seasons since 1999 are 2022 and 2024 — and both were followed by 10–3.</p>
       <p>The coach changed the <i>shape</i> of the team more than its ceiling. Riley fielded <b>#1, #1, #3, #3, #3</b> SP+ offenses over defenses ranked <b>#43, #84, #48, #15, #57</b> — four of five at #43 or worse; Venables rebuilt the defense <b>#65 → #4</b> while the offense fell to <b>#76</b> (2024) and <b>#51</b> (2025). Three independent systems agree on the shape — SP+, ESPN's index, and play-level EPA built from raw play-by-play.</p>
-      <p>The SEC move made the schedule much harder (strength-of-schedule rank <b>#41 → #12</b>), though how much of the on-field decline it explains is <b>not resolvable at two seasons</b> — the point estimate is ~40% on an interval that crosses zero; the rest was a real 2024 collapse that 2025 reversed (SP+ #14, 5–2 vs ranked teams, a CFP berth). Recruiting rank explains almost nothing inside OU's #3–#19 band. And luck? <b>+6.3 wins</b> for Riley's teams, about +1.3 a season (20–7 in one-score games), <b>−3.0</b> for Venables' (9–10, and 0–4 in bowls and the playoff). <span class="muted">Estimated from confirmed scores.</span></p>
+      <p>The SEC move made the schedule much harder (strength-of-schedule rank <b>#41 → #12</b>), though how much of the on-field decline it explains is <b>not something two seasons can show</b>. There was also a real 2024 collapse that 2025 reversed (SP+ #14, 5–2 vs ranked teams, a CFP berth). Recruiting rank explains almost nothing inside OU's #3–#19 band. And luck? <b>+6.3 wins</b> for Riley's teams, about +1.3 a season (20–7 in one-score games), <b>−3.0</b> for Venables' (9–10, and 0–4 in bowls and the playoff). <span class="muted">Estimated from confirmed scores.</span></p>
       <p style="margin-top:14px;padding:12px 14px;border-left:3px solid #841617;background:rgba(132,22,23,.08)">
-        <b>Live: 2026 season.</b> Oklahoma is <b>1-1 through two completed games</b> — 51-0 over UTEP, then
-        <b>10-17 at Michigan</b> on Sep 12 — and has fallen from #10 to #24. The Sep 19 New Mexico game was
-        underway at the last refresh; no score is shown until a game is final. Through two games the defense is allowing
-        <b>−0.21 EPA per play</b> while the offense sits at <b>+0.04</b>: the same defense-led shape as
-        2024 and 2025, on a sample far too small to lean on.
-        <span class="muted">Updated Sep 19, evening CT.</span>
+        <b>2026 regular season.</b> Oklahoma went <b>8–4</b> (6–3 SEC), beat No. 1 Texas 27–24, and plays Wisconsin in the
+        Citrus Bowl on January 2. The pattern held: the defense ranks <b>4th</b> in expected points per play and the offense
+        <b>111th</b> of 139 teams. The season joins the analysis once it is complete.
+        <span class="muted">Updated December 25, 2026.</span>
       </p>
       <p class="muted" style="font-size:13px">No CollegeFootballData key is used. Play-level EPA comes from open ESPN-derived play-by-play that needs no key — correcting an earlier build that wrongly marked those metrics unavailable (logged as C32). Turnover, penalty, third-down and red-zone data do still require a key and remain NOT AVAILABLE. Source: <code>football/</code> module, validator + offline tests.</p>
     </div>
@@ -178,15 +176,15 @@
 <section id="methods"><div class="wrap">
   <div class="eyebrow">For the data / analytics reader</div>
   <h2>What the project demonstrates</h2>
-  <p class="lead">The 2026 events post-date the analyst model's training cutoff, so 100% of the data was gathered live and held to a strict integrity standard. The build, not just the charts, is the deliverable.</p>
+  <p class="lead">The data checks, the tests and the log of mistakes matter as much as the charts. An AI assistant helped write code, collect figures and check claims.</p>
   <div class="grid proves" style="margin-top:20px">
-    <div class="feat"><h3>Live data verification</h3><p>Every figure pulled from live sources (ESPN/NCAA box scores, official sheets), not model memory; the championship was confirmed via ESPN's data API the moment it went final.</p></div>
+    <div class="feat"><h3>Live data verification</h3><p>Figures come from ESPN and NCAA box scores and official team sheets, and each row names its source.</p></div>
     <div class="feat"><h3>Confidence tagging</h3><p>Every cell carries CONFIRMED / REPORTED / ESTIMATED / NOT_FOUND so readers see exactly how solid each number is.</p></div>
     <div class="feat"><h3>Dataset validation</h3><p>Schema-aware validators on every CSV (columns, rows, provenance) plus cross-foot checks (the 47 titles reconcile to 40 + 7 three independent ways).</p></div>
-    <div class="feat"><h3>Deterministic builds</h3><p><code>make all</code> regenerates every chart and a checksummed manifest byte-identically; CI runs the validators on every push.</p></div>
+    <div class="feat"><h3>Deterministic builds</h3><p><code>make all</code> regenerates every chart and a checksummed manifest; CI runs the validators on every push.</p></div>
     <div class="feat"><h3>Contradiction logging</h3><p>A living log records conflicts found and how each was resolved (e.g., a one-run record corrected 6-4 → 11-3; a pitcher misattribution caught and fixed).</p></div>
     <div class="feat"><h3>Prediction ledger</h3><p>Falsifiable predictions are recorded with outcomes — including the Game-3 miss — so the work can be scored honestly after the fact.</p></div>
-    <div class="feat"><h3>No fabricated metrics</h3><p>Advanced stats that don't exist for college baseball (wOBA/FIP/exit velo) are labeled NOT AVAILABLE rather than invented; the unannounced MVP is marked pending.</p></div>
+    <div class="feat"><h3>No fabricated metrics</h3><p>Advanced stats that don't exist for college baseball (wOBA/FIP/exit velo) are labeled NOT AVAILABLE rather than invented.</p></div>
     <div class="feat"><h3>Reproducible scripts</h3><p>Stdlib-plus-pandas Python, fixed seeds, one-command rebuild; anyone can re-run the analysis end to end.</p></div>
     <div class="feat"><h3>Multi-module design</h3><p>Four self-contained modules (baseball, softball, all-sports championships, social) share one integrity standard and one build.</p></div>
   </div>
@@ -208,10 +206,10 @@
     <dt>Problem</dt><dd>Why did an unranked, 14–16-SEC Oklahoma team win the 2026 College World Series — and what does OU's full championship record actually look like once you separate signal from narrative?</dd>
     <dt>Data sources</dt><dd>Live ESPN / NCAA.com box scores, official OU stat sheets, WarrenNolan/RPI, Baseball America, and an ESPN data API for the live final — all cited per figure.</dd>
     <dt>Methods</dt><dd>Premise verification → parallel live data pulls → adversarial fact-checking → confidence tagging → sabermetric & survivorship modeling (Pythagorean, ELO, logistic/PCA/k-means, Monte Carlo) → reproducible build.</dd>
-    <dt>Outputs</dt><dd>4 modules · 40+ tagged datasets · 30+ charts · an interactive title wall · social-ready assets · a distribution playbook · this site.</dd>
+    <dt>Outputs</dt><dd>4 modules · 40+ tagged datasets · 30+ charts · a dbt and DuckDB project with 35 data tests · an interactive season explorer · this site.</dd>
     <dt>What changed through verification</dt><dd>Multiple self-corrections shipped: a one-run record fixed (6-4 → 11-3), an "offense-only" narrative corrected to a pitching story, stale roster names removed, a pitcher misattribution caught, and the softball "player development" premise overturned (the stars were elite recruits, not developed sleepers).</dd>
-    <dt>Final result</dt><dd>OU is a deserving <i>and</i> statistically unlikely 2026 champion (47th national title overall); softball is the greatest peak but not the greatest program; OU is, by trophy count, an Olympic-sport dynasty more than a football school.</dd>
-    <dt>What I'd improve next</dt><dd>A peer-school NCAA-title comparison (where does OU's 40 rank nationally?), a true play-by-play/WPA engine (currently flagged not built), automated resolution of the pending 2026 MVP, and a deployed live URL with the CI badge.</dd>
+    <dt>Final result</dt><dd>OU was an unlikely 2026 baseball champion (47th national title overall); softball is the greatest peak but not the greatest program; OU is, by trophy count, an Olympic-sport dynasty more than a football school.</dd>
+    <dt>What I'd improve next</dt><dd>A peer-school NCAA-title comparison (where does OU's 40 rank nationally?), the 2026 football season once the bowl is played, and play-level football data back to 2004.</dd>
   </dl>
 </div></section>
 
@@ -330,7 +328,7 @@
     ["assets/champ_timeline.png","The 47-title timeline","Two clusters 50 years apart: the 1950s and the 2010s–2020s.","championships"],
     ["assets/champ_cumulative.png","Cumulative titles","More than half of OU's national titles have come since 2000.","championships"],
     ["assets/bb_ranking.png","Baseball ranking trajectory","Out of every Top 25 entering the tournament, then champion.","baseball"],
-    ["assets/bb_postseason.png","Baseball postseason scores","10–1 in the NCAA Tournament, by an average of ~+6 runs.","baseball"],
+    ["assets/bb_postseason.png","Baseball postseason scores","11–2 in the NCAA Tournament, outscoring opponents 118–53.","baseball"],
     ["assets/bb_pca.png","Champion-vs-field separation","Champions barely separate from the Omaha field — the title is high-variance.","baseball"],
     ["assets/bb_ratings.png","Ratings comparison","Opponent-adjusted, OU rated far higher than its #24 selection RPI.","baseball"],
     ["assets/sb_timeline.png","Softball dynasty timeline","Eight titles and the first-ever D1 four-peat (2021–24).","softball"],

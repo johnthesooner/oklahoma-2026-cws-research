@@ -6,7 +6,7 @@
 
 Every figure below traces to a cell in `data/*.csv` carrying a `confidence` and `source` column. Tags: `[CONFIRMED]` official or two independent sources · `[REPORTED]` one credible source · `[ESTIMATED]` computed, formula shown · `NOT_AVAILABLE` does not exist in public college baseball and was not invented.
 
-**Provenance caveat, stated once.** These events post-date the analyst model's training cutoff, so every figure was gathered live rather than recalled. Season rate statistics are pegged to Oklahoma's official cumulative through Finals Game 1 by documented convention, so the season line reads 42-22 rather than the final 43-23; the three Finals games live in `postseason_games.csv`. Unlike the football module, this data is **hand-transcribed and single-sourced**. It has a validator but no reproducible ingest.
+**Provenance caveat, stated once.** An AI assistant helped collect and check these figures from live sources, and each one names its source. Season rate statistics are pegged to Oklahoma's official cumulative through Finals Game 1 by documented convention, so the season line reads 42-22 rather than the final 43-23; the three Finals games live in `postseason_games.csv`. Unlike the football module, this data is **hand-transcribed and single-sourced**. It has a validator but no reproducible ingest.
 
 ---
 
@@ -20,7 +20,7 @@ Every figure below traces to a cell in `data/*.csv` carrying a `confidence` and 
 6. **Historically this is a recognisable archetype, not a freak.** Against a database of champions since 2000, Oklahoma's closest statistical match is **2022 Ole Miss** — also unseeded, also a sub-.500 SEC team that won it all. Its **4.94 ERA would be the highest of any champion since 2000**. `[ESTIMATED]` — MEDIUM.
 7. **The title was genuinely improbable and I logged my own miss.** Champions barely separate from the rest of the Omaha field in any model I could fit, so the title is high-variance by nature. Before the deciding game my own model made Oklahoma a roughly 41-44% underdog. Oklahoma won 13-2. That prediction is recorded as a **MISS** in `data/predictions_ledger.csv` and left there. `[ESTIMATED]` — see §4 on what these models can and cannot support.
 
-**The verdict.** Both stories are true and the split is roughly **55% sustainable strength, 35% timed hot streak, 10% matchups** — an analyst's estimate, not a measurement, and the least defensible number in this report. The defensible version: Oklahoma was a genuinely above-average team badly measured by its conference record, which then played about five runs per game better than its own baseline for three weeks. Neither half alone explains a championship.
+**The verdict.** Both stories are true. Oklahoma was an above-average team that its conference record undersold, and it then played about five runs per game better than its own baseline for three weeks. Neither half alone explains a championship, and this data can't say what share each one earned.
 
 ---
 
@@ -31,7 +31,7 @@ The question is only answerable if both terms are numbers. They are defined here
 - **Sustainable strength** = performance across the full season against the population it would face in the tournament, i.e. its record and run differential against 2026 NCAA Tournament teams. Oklahoma: **19-17, −0.2 runs per game**.
 - **Hot streak** = the gap between postseason performance and that baseline. Oklahoma: **+5.0 runs per game in the tournament**, a swing of about **5.2 runs per game**.
 
-That framing is what makes the two stories compatible. A team with a −0.2 baseline does not win a national title; a team that swings +5.2 runs per game for thirteen games does. The 55/35/10 split is an attempt to weight those, and it should be read as a judgement rather than an output.
+That framing is what makes the two stories compatible. A team with a −0.2 baseline does not win a national title; a team that swings +5.2 runs per game for thirteen games does.
 
 ---
 
@@ -61,7 +61,7 @@ This report fits a logistic regression, a k-nearest-neighbour classifier, princi
 
 Those are too many estimators for that much evidence. The leave-one-out AUC of 0.55 is the tell: the model is not separating champions from the field, which is itself the finding. The Monte Carlo adds nothing a closed-form calculation would not give. They are retained here because they were run and reported honestly, and removing them after the fact would be its own kind of dishonesty — but they should be read as **exploratory description, not inference**, and the 6-13% range is better understood as "low, and not knowable precisely" than as a calibrated probability.
 
-The single most defensible quantitative claim in this report is the opponent-tier table in finding 2. The least defensible is the 55/35/10 split.
+The single most defensible quantitative claim in this report is the opponent-tier table in finding 2.
 
 ---
 
