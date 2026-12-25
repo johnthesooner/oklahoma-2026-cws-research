@@ -216,3 +216,35 @@ def test_unfinished_games_carry_no_score():
     assert (final.ou_pts.str.strip() != "").all()
     for r in final.itertuples():
         assert (int(r.ou_pts) > int(r.opp_pts)) == (r.result == "W")
+
+
+# ---------------------------------------------------------------- 2026 tracker parsing
+import update_2026 as u26  # noqa: E402
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("September 12", "2026-09-12"),
+    ("January 2, 2027", "2027-01-02"),      # bowl games carry their own year
+    ("January 2", "2027-01-02"),            # and belong to the next year when they don't
+    ("TBD", None),
+])
+def test_wiki_dates(text, expected):
+    assert u26.parse_wiki_date(text) == expected
+
+
+@pytest.mark.parametrize("dash", ["-", "–", "—", "―", "−", "‑"])
+def test_wiki_scores_accept_every_dash_editors_use(dash):
+    assert u26.parse_wiki_score(f"21{dash}13") == (21, 13)
+
+
+def test_wiki_unplayed_game_has_no_score():
+    assert u26.parse_wiki_score("") is None
+
+
+def test_tied_sp_plus_teams_share_a_rank(monkeypatch):
+    """The source prints ties in an arbitrary order, so its printed rank can't be trusted."""
+    import build_ratings as br
+    rows = "1. Texas 20.0 (40.0/20.0) 2. {} 9.5 (27.9/17.8) 3. {} 9.5 (25.9/17.8) 4. Rice 1.0 (20.0/19.0)"
+    for order in (("Auburn", "Oklahoma"), ("Oklahoma", "Auburn")):
+        monkeypatch.setattr(br, "get", lambda *a, page=rows.format(*order), **k: page)
+        assert br.sp_modern(2024, refresh=False)["sp_rank"] == 2
