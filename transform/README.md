@@ -34,4 +34,4 @@ make dbt
 | `assert_games_span_1999_to_2025` | An unfinished season gets into the results |
 | `assert_epa_ranks_within_field` | A rank is higher than the number of teams |
 
-`export_web.py` writes the final tables to the file behind the [interactive page](https://johnthesooner.github.io/oklahoma-2026-cws-research/site/explore.html).
+`export_web.py` writes the final tables to the file behind the [interactive page](https://johnthesooner.github.io/oklahoma-football/site/explore.html).

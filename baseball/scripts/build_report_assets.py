@@ -73,7 +73,7 @@ def main() -> int:
     charts = {p.name: {"sha256": sha256(p)} for p in sorted(CHARTS.glob("*.png"))}
 
     manifest = {
-        "project": "oklahoma-2026-cws-research",
+        "project": "oklahoma-football",
         "note": "Deterministic build manifest. No timestamps embedded by design.",
         "datasets": datasets,
         "charts": charts,

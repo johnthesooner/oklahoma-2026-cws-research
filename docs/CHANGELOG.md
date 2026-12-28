@@ -3,6 +3,7 @@
 What changed in each version. File paths in older entries are from before the folders were rearranged on 27 December 2026.
 
 ## 2026-12-27
+- **Renamed the repository** from `oklahoma-2026-cws-research` to `oklahoma-football`. The website address changed with it.
 - **Simplified the repository.** The baseball files moved from the top folder into `baseball/`, the social media charts into
   `championships/social/`, and the source conflicts, predictions and case study into `docs/`. No data or results changed.
 - **Rewrote the website** to open with the football finding. The title chart has its own page.

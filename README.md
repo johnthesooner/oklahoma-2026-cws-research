@@ -1,8 +1,8 @@
 # What changed when Oklahoma football changed coaches
 
-[![CI](https://github.com/johnthesooner/oklahoma-2026-cws-research/actions/workflows/ci.yml/badge.svg)](https://github.com/johnthesooner/oklahoma-2026-cws-research/actions/workflows/ci.yml)
+[![CI](https://github.com/johnthesooner/oklahoma-football/actions/workflows/ci.yml/badge.svg)](https://github.com/johnthesooner/oklahoma-football/actions/workflows/ci.yml)
 
-**[Website](https://johnthesooner.github.io/oklahoma-2026-cws-research/site/)** · **[Explore the data](https://johnthesooner.github.io/oklahoma-2026-cws-research/site/explore.html)** · [Case study](docs/CASE_STUDY.md) · [Full report](football/report/OKLAHOMA_FOOTBALL_ERAS_REPORT.md)
+**[Website](https://johnthesooner.github.io/oklahoma-football/site/)** · **[Explore the data](https://johnthesooner.github.io/oklahoma-football/site/explore.html)** · [Case study](docs/CASE_STUDY.md) · [Full report](football/report/OKLAHOMA_FOOTBALL_ERAS_REPORT.md)
 
 I analyzed 356 games from 1999 to 2025, across three head coaches, with Python, dbt and DuckDB.
 
@@ -47,8 +47,8 @@ elite offenses with weak defenses. Brent Venables reversed that.
 ## Run it
 
 ```bash
-git clone https://github.com/johnthesooner/oklahoma-2026-cws-research.git
-cd oklahoma-2026-cws-research
+git clone https://github.com/johnthesooner/oklahoma-football.git
+cd oklahoma-football
 python3 -m venv .venv && source .venv/bin/activate
 make install
 make dbt

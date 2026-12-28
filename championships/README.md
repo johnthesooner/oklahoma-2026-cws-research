@@ -2,7 +2,7 @@
 
 Oklahoma claims 47 national titles in seven sports: 40 NCAA team titles, and 7 in football that were decided by polls.
 
-**[See them on one chart](https://johnthesooner.github.io/oklahoma-2026-cws-research/site/titles.html)** · [Read the report](report/OKLAHOMA_NATIONAL_CHAMPIONSHIPS.md) · [Data](data/ou_all_championships.csv)
+**[See them on one chart](https://johnthesooner.github.io/oklahoma-football/site/titles.html)** · [Read the report](report/OKLAHOMA_NATIONAL_CHAMPIONSHIPS.md) · [Data](data/ou_all_championships.csv)
 
 | Sport | Titles |
 | --- | --- |

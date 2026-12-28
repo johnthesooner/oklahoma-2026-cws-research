@@ -2,7 +2,7 @@
 
 Three plain HTML pages with no framework: `index.html` (the findings), `explore.html` (every game and season) and
 `titles.html` (every national title). GitHub Pages serves them at
-[johnthesooner.github.io/oklahoma-2026-cws-research/site](https://johnthesooner.github.io/oklahoma-2026-cws-research/site/).
+[johnthesooner.github.io/oklahoma-football/site](https://johnthesooner.github.io/oklahoma-football/site/).
 
 To preview, run this from the top of the repository and open http://localhost:8000:
 
