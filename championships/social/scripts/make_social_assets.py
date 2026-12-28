@@ -19,9 +19,9 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 from matplotlib.animation import FuncAnimation, PillowWriter
 
-ROOT = Path(__file__).resolve().parent.parent          # social/
+ROOT = Path(__file__).resolve().parent.parent          # championships/social/
 OUT = ROOT / "out"
-MASTER = ROOT.parent / "championships" / "data" / "ou_all_championships.csv"
+MASTER = ROOT.parent / "data" / "ou_all_championships.csv"
 DPI = 100
 CHAR, CREAM, MUTE = "#141414", "#f4efe3", "#9a948a"
 CRIMSON, CRIMSON_BG, GOLD = "#b1232f", "#841617", "#d4a72c"

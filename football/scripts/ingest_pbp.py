@@ -7,7 +7,7 @@ play-level metric `NOT_AVAILABLE`, with the stated blocker being the lack of a
 CollegeFootballData API key. **That was wrong.** The sportsdataverse project publishes
 pre-built, ESPN-derived college-football play-by-play as GitHub Release assets — the same
 assets cfbfastR's `load_espn_cfb_pbp()` consumes — with no key, no account and no
-authentication. The mislabel is logged in `data/contradictions_log.csv` and in
+authentication. The mislabel is logged in `docs/contradictions_log.csv` and in
 `football/audit/FOOTBALL_DATA_AUDIT.md`; a `NOT_AVAILABLE` that turns out to be available is
 the most damaging kind of error a confidence-graded project can make, so it is recorded rather
 than quietly corrected.

@@ -735,7 +735,7 @@ So on the raw numbers, OU would **not** be flagged as a typical title team — i
 
 ## PHASE 12 — AUDIT-DRIVEN ADDITIONS: MONTHLY SPLITS, LUCK TESTS, OPPONENT-ADJUSTED RATINGS & THE BETTING MARKET
 
-This phase was added after a skeptical research-sprint audit ([`audit/EVERYTHING_STILL_MISSING.md`](../audit/EVERYTHING_STILL_MISSING.md)) exposed gaps: no game-log layer, no opponent adjustment, no luck test, and the betting market ignored. All figures are computed by `scripts/gamelog_market_analysis.py` from new datasets (`game_log.csv`, `ratings.csv`, `betting.csv`); raw output in `data/gamelog_market_output.md`. **It also corrects three earlier claims** (flagged below).
+This phase was added after a skeptical research-sprint audit exposed gaps: no game-log layer, no opponent adjustment, no luck test, and the betting market ignored. All figures are computed by `scripts/gamelog_market_analysis.py` from new datasets (`game_log.csv`, `ratings.csv`, `betting.csv`); raw output in `data/gamelog_market_output.md`. **It also corrects three earlier claims** (flagged below).
 
 ### 12.1 Monthly splits — the collapse → surge, quantified (Chart 16)
 
@@ -845,7 +845,7 @@ Using an **ELO-derived per-game win probability** (OU 1722.75 vs UNC 1753.58 →
 
 - **Final:** OU won Game 1 (9–3), lost Game 2 (6–2), then **won Game 3, 13–2 — OU is the 2026 champion.** The model gave OU only **≈46%** in that deciding game; the **~54% likelier outcome did not happen** — a clean illustration of how a sub-coin-flip favorite still loses the single game.
 - **The pre-series read was ≈ 43%** (matching the market's +142, ~41%): the model correctly cast OU as a **slight underdog who nonetheless won** — exactly the high-variance tournament outcome the survivorship model says is decisive.
-- **Honest scorecard:** the in-series model's Game-3 call (UNC slightly favored) **missed**; logged as P1 = MISS in `data/predictions_ledger.csv`. Being well-calibrated means a 46% team wins ~46% of the time — and this was one of them.
+- **Honest scorecard:** the in-series model's Game-3 call (UNC slightly favored) **missed**; logged as P1 = MISS in `docs/predictions_ledger.csv`. Being well-calibrated means a 46% team wins ~46% of the time — and this was one of them.
 
 ### 13.6 Synthesis — the two models tell a consistent story
 
@@ -909,8 +909,8 @@ A run-expectancy / WPA engine would require **per-event base-out play-by-play, w
 ### 14.6 New infrastructure — predictions ledger & contradictions log
 
 Two standing artifacts now ship with the repo (P2 #16):
-- **`data/predictions_ledger.csv`** — 6 falsifiable predictions with status tracking. Notable: **P5 ("OU's pitching is vulnerable enough that an elite staff can suppress the power surge") is now marked HIT** — Game 2 (OU 0 HR, 2 runs) confirmed it.
-- **`data/contradictions_log.csv`** — 14 logged conflicts/corrections found across the project (RPI timestamps, the 6-4→11-3 one-run fix, "offense-only"→June-pitching, overstated "lineup changes," etc.), with resolution status. A living self-audit.
+- **`docs/predictions_ledger.csv`** — 6 falsifiable predictions with status tracking. Notable: **P5 ("OU's pitching is vulnerable enough that an elite staff can suppress the power surge") is now marked HIT** — Game 2 (OU 0 HR, 2 runs) confirmed it.
+- **`docs/contradictions_log.csv`** — 14 logged conflicts/corrections found across the project (RPI timestamps, the 6-4→11-3 one-run fix, "offense-only"→June-pitching, overstated "lineup changes," etc.), with resolution status. A living self-audit.
 
 > Charts for this phase: **23** (opponent tiers), **24** (luck battery), **25** (betting calibration).
 
@@ -954,7 +954,7 @@ Two standing artifacts now ship with the repo (P2 #16):
 
 ### Most Outstanding Player — ⏳ awaiting official announcement [NOT_FOUND]
 
-The CWS Most Outstanding Player had **not been officially posted** at finalization (the game had just ended; recap pages were still cache-lagged). On the field the strongest case belongs to **SS Jaxon Willits** (13 CWS hits; 3-for-4 in the clincher); tournament-long candidates **Deiten Lachance** (2-HR Finals opener, team RBI leader) and freshman LHP **Cord Rager** (7 shutout IP vs. Alabama, the Game-1 win) remain in the conversation. **Recorded as pending, not invented** — see `data/predictions_ledger.csv` P6.
+The CWS Most Outstanding Player had **not been officially posted** at finalization (the game had just ended; recap pages were still cache-lagged). On the field the strongest case belongs to **SS Jaxon Willits** (13 CWS hits; 3-for-4 in the clincher); tournament-long candidates **Deiten Lachance** (2-HR Finals opener, team RBI leader) and freshman LHP **Cord Rager** (7 shutout IP vs. Alabama, the Game-1 win) remain in the conversation. **Recorded as pending, not invented** — see `docs/predictions_ledger.csv` P6.
 
 ### What changed from pre-Finals expectations (through Game 2)
 

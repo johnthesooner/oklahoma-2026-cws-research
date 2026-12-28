@@ -20,7 +20,11 @@ import sys
 from pathlib import Path
 import pandas as pd
 
-DATA = Path(__file__).resolve().parent.parent / "data"
+ROOT = Path(__file__).resolve().parent.parent  # baseball/
+DATA = ROOT / "data"
+# These two logs cover every sport, so they live in the top-level docs folder.
+DOCS = ROOT.parent / "docs"
+SHARED_LOGS = {"predictions_ledger.csv", "contradictions_log.csv"}
 
 # Allowed confidence vocabulary (a value may carry a "-suffix", e.g. CONFIRMED-score).
 ALLOWED_CONFIDENCE = {"CONFIRMED", "REPORTED", "ESTIMATED", "NOT_FOUND", "NOT_AVAILABLE"}
@@ -241,7 +245,7 @@ def base_conf(v: str) -> str:
 
 
 def validate_file(name: str, spec: dict, r: Report) -> None:
-    path = DATA / name
+    path = (DOCS if name in SHARED_LOGS else DATA) / name
     if not path.exists():
         r.err(f"[{name}] FILE MISSING")
         return
