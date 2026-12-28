@@ -1,8 +1,15 @@
 # Changelog
 
-All notable changes to this research package. Versions are git tags; the project
-follows a research-iteration cadence (each release adds a verified analysis layer,
-never a fabricated result). Format loosely follows [Keep a Changelog](https://keepachangelog.com).
+What changed in each version. File paths in older entries are from before the folders were rearranged on 27 December 2026.
+
+## 2026-12-27
+- **Simplified the repository.** The baseball files moved from the top folder into `baseball/`, the social media charts into
+  `championships/social/`, and the source conflicts, predictions and case study into `docs/`. No data or results changed.
+- **Rewrote the website** to open with the football finding. The title chart has its own page.
+- **Fixed the title chart on the website.** Its sport labels were upside down, so softball's titles appeared beside
+  "Baseball" and men's gymnastics' beside "Men's golf".
+- **Corrected a softball count on the website.** It said 8 titles from 2010 to 2026. That period has 7. The eighth was in 2000.
+- **Removed working notes** from before the 2026 final, and a second copy of the title chart. They remain in the git history.
 
 ## [Unreleased] — 2026-12-25
 - **Updated 2026.** The tracker had stopped at 19 September. It now has all 12 regular-season results (8-4), each agreed by

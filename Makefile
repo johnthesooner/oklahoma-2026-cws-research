@@ -8,32 +8,39 @@ DBT ?= $(abspath $(PYTHON)) -m dbt.cli.main
 .PHONY: help install validate charts build softball championships dbt dbt-docs football football-2026 football-pbp football-data football-data-check football-crosscheck test social site all clean
 
 help: ## Show this help
-	@echo "2026 Oklahoma Sooners CWS research — make targets:"
-	@echo "  make install   Install Python dependencies (requirements.txt)"
-	@echo "  make validate  Validate all datasets (schema, rows, confidence, sources)"
-	@echo "  make charts    Regenerate the chart suite"
-	@echo "  make build     Validate + charts + deterministic build manifest"
-	@echo "  make football  Validate + rebuild the football eras module"
-	@echo "  make test      Run the offline pytest suite (football module)"
-	@echo "  make dbt       Build the dbt/DuckDB warehouse + 35 data tests"
-	@echo "  make football-crosscheck  Verify the football game log against ESPN (network)"
-	@echo "  make football-data        Rebuild the football seasons + ratings tables from source"
-	@echo "  make football-pbp         Pull key-free play-by-play EPA (no API key needed)"
-	@echo "  make football-2026        Refresh the in-progress 2026 season tracker"
-	@echo "  make all       Rebuild everything (baseball + softball + championships + football)"
-	@echo "  make clean     Remove build manifest and Python caches"
+	@echo "make install              Install the Python packages"
+	@echo "make all                  Rebuild all four studies"
+	@echo "make football             Check the football data, then rebuild its numbers and charts"
+	@echo "make build                Same for baseball"
+	@echo "make softball             Same for softball"
+	@echo "make championships        Same for the national titles"
+	@echo "make dbt                  Build the dbt tables and run 35 data tests"
+	@echo "make test                 Run the Python tests (no network)"
+	@echo "make validate             Check every data file"
+	@echo "make site                 Refresh the website's charts and data"
+	@echo "make social               Redraw the social media charts"
+	@echo ""
+	@echo "These need a network:"
+	@echo "make football-crosscheck  Compare every game with ESPN"
+	@echo "make football-data        Rebuild the season and rating tables from their sources"
+	@echo "make football-data-check  Report any difference from those sources"
+	@echo "make football-pbp         Download play-by-play data"
+	@echo "make football-2026        Update the 2026 season"
 
 install: ## Install dependencies
 	$(PYTHON) -m pip install -r requirements.txt
 
 validate: ## Validate datasets
-	$(PYTHON) scripts/validate_data.py
+	$(PYTHON) baseball/scripts/validate_data.py
+	$(PYTHON) softball/scripts/validate_softball.py
+	$(PYTHON) championships/scripts/validate_championships.py
+	$(PYTHON) football/scripts/validate_football.py
 
 charts: ## Regenerate charts
-	$(PYTHON) charts/make_charts.py
+	$(PYTHON) baseball/charts/make_charts.py
 
 build: ## Full reproducible build (validate -> charts -> manifest)
-	$(PYTHON) scripts/build_report_assets.py
+	$(PYTHON) baseball/scripts/build_report_assets.py
 
 softball: ## Validate + rebuild the softball module
 	$(PYTHON) softball/scripts/validate_softball.py
@@ -74,7 +81,7 @@ test: ## Offline unit + dataset-consistency tests
 	$(PYTHON) -m pytest football/tests -q
 
 social: ## Generate social-media assets (carousel + GIF) from the championships data
-	$(PYTHON) social/scripts/make_social_assets.py
+	$(PYTHON) championships/social/scripts/make_social_assets.py
 
 site: ## Build the landing page's assets and the explorer data bundle
 	$(PYTHON) site/build_site.py
@@ -83,6 +90,6 @@ site: ## Build the landing page's assets and the explorer data bundle
 all: build softball championships football ## Rebuild everything (baseball + softball + championships + football)
 
 clean: ## Remove generated manifest and caches
-	rm -f build_manifest.json
+	rm -f baseball/build_manifest.json
 	find . -name "__pycache__" -type d -prune -exec rm -rf {} +
 	find . -name "*.pyc" -delete

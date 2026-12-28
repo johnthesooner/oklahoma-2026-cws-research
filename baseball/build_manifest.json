@@ -77,7 +77,7 @@
       "sha256": "4dabdbff66589dec78f9ca02eedfd24a9fb8d8af46cbc2d2f598bff5fe8d89e4"
     }
   },
-  "dataset_count": 28,
+  "dataset_count": 26,
   "datasets": {
     "betting.csv": {
       "data_rows": 13,
@@ -86,10 +86,6 @@
     "champions.csv": {
       "data_rows": 22,
       "sha256": "92dfa6f5c002ab69f32b33eee013a432c694431327e5f07935a8a6bb5f3eacbf"
-    },
-    "contradictions_log.csv": {
-      "data_rows": 33,
-      "sha256": "9da8f48c4dbef8ebd309cdcf6217f2d5e0d1649f242a4e1ed7e52ae438264f54"
     },
     "cws_field.csv": {
       "data_rows": 41,
@@ -150,10 +146,6 @@
     "postseason_games.csv": {
       "data_rows": 14,
       "sha256": "705236502af9aaa9dd23c75b4910981d4f83bf28e4813cfde184134a7788c3ee"
-    },
-    "predictions_ledger.csv": {
-      "data_rows": 7,
-      "sha256": "b188ce145b1bbf7b5f58c31bd1d143b41848faf2950143930603ee86bf3f6c5b"
     },
     "ratings.csv": {
       "data_rows": 14,

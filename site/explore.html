@@ -3,74 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Explore — Oklahoma Football 1999–2025</title>
-<meta name="description" content="Filter, sort and drill into 356 Oklahoma football games and 27 seasons. Every figure queried from a dbt/DuckDB warehouse built from committed source data.">
+<title>Explore Oklahoma football, 1999–2025</title>
+<meta name="description" content="Filter and sort 356 Oklahoma football games across 27 seasons.">
 <meta name="author" content="John Seals">
-<meta property="og:title" content="Explore — Oklahoma Football 1999–2025">
-<meta property="og:description" content="356 games, 27 seasons, three coaching eras. Filter, sort and drill from any aggregate down to the games behind it.">
+<meta property="og:title" content="Explore Oklahoma football, 1999–2025">
+<meta property="og:description" content="Filter and sort 356 games across 27 seasons and three head coaches.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://johnthesooner.github.io/oklahoma-2026-cws-research/site/explore.html">
 <link rel="stylesheet" href="styles.css">
 <style>
   .toolbar{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;margin:18px 0 22px;
            padding:16px;border:1px solid rgba(128,128,128,.35);border-radius:10px}
-  .toolbar label{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;
-                 opacity:.7;margin-bottom:5px}
+  .toolbar label{display:block;font-size:13px;color:var(--muted);margin-bottom:5px}
+  .toolbar .chip{color:var(--ink);border-color:var(--line2);font-size:14px;padding:8px 14px}
+  .hero{padding:44px 0 32px}
   .toolbar select,.toolbar input{background:rgba(128,128,128,.12);color:inherit;
     border:1px solid rgba(128,128,128,.35);border-radius:6px;padding:7px 9px;font-size:14px;font:inherit}
   table.data{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:6px}
-  table.data th{text-align:left;font-weight:600;font-size:11.5px;text-transform:uppercase;
-    letter-spacing:.05em;opacity:.72;padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.35);
-    cursor:pointer;white-space:nowrap;user-select:none}
+  table.data th{text-align:left;font-weight:600;font-size:12.5px;
+    color:var(--muted);padding:8px 7px;border-bottom:1px solid rgba(128,128,128,.35);
+    cursor:pointer;vertical-align:bottom;line-height:1.3;user-select:none}
   table.data th:hover{opacity:1}
-  table.data td{padding:7px 10px;border-bottom:1px solid rgba(128,128,128,.12);white-space:nowrap}
+  table.data td{padding:7px;border-bottom:1px solid rgba(128,128,128,.12);white-space:nowrap}
   table.data tbody tr:hover{background:rgba(128,128,128,.12)}
   table.data tr.clickable{cursor:pointer}
-  .num{text-align:right;font-variant-numeric:tabular-nums}
+  table.data .num{text-align:right;font-variant-numeric:tabular-nums}
   .win{color:#1f7a33}.loss{color:#b3261e}
-  .pct{display:inline-block;min-width:52px;font-size:11px;opacity:.65;font-variant-numeric:tabular-nums}
   .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
-  .cap{font-size:12.5px;opacity:.7;margin:10px 0 0}
+  .cap{font-size:14px;color:var(--muted);margin:10px 0 0}
   .backlink{font-size:13px;margin-bottom:6px;display:inline-block}
   .kpis{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
   .kpi{border:1px solid rgba(128,128,128,.35);border-radius:9px;padding:12px 16px;min-width:104px}
   .kpi .v{font-size:23px;font-weight:700;font-variant-numeric:tabular-nums}
-  .kpi .l{font-size:11px;text-transform:uppercase;letter-spacing:.05em;opacity:.65;margin-top:3px}
+  .kpi .l{font-size:13px;color:var(--muted);margin-top:3px}
 </style>
 </head>
 <body>
 
 <nav><div class="wrap">
-  <span class="brand">Oklahoma <b>·</b> A Data Story</span>
+  <a class="brand" href="index.html">Oklahoma football</a>
   <div class="navlinks">
-    <a href="index.html">Overview</a>
-    <a href="index.html#football">Football</a>
-    <a href="explore.html">Explore</a>
-    <a href="index.html#methods">Methods</a>
+    <a href="explore.html" aria-current="page">Explore the data</a>
+    <a href="index.html#studies">Other studies</a>
+    <a href="index.html#methods">How I checked it</a>
   </div>
 </div></nav>
 
 <header class="hero"><div class="wrap">
-  <div class="eyebrow">356 games · 27 seasons · three coaching eras</div>
   <h1>Explore the data</h1>
-  <p>Every figure here is queried from a DuckDB warehouse built by dbt from the repository's committed
-     source files, with 35 data tests asserting it reconciles. Filter, sort any column, and click any
-     season to see the games behind it.</p>
+  <p>356 games, 27 seasons and three head coaches. Sort any column, or click a season to see its games.</p>
 </div></header>
 
 <section><div class="wrap">
-  <h2>By coaching era</h2>
+  <h2>By coach</h2>
   <div class="scroll"><table class="data" id="eraTable"></table></div>
-  <p class="cap">The two postseason columns differ only by conference championship games, where Stoops
-     went 7-1 and Riley 4-0. An earlier version of this project published only the combined figure and
-     so showed both coaches with winning postseason records; their bowl-and-playoff records are 9-9
-     and 2-3.</p>
+  <p class="cap">"All postseason" adds conference title games, where Stoops went 7-1 and Riley 4-0, to bowls and
+     playoff games. "One-score" means decided by 8 points or fewer.</p>
 </div></section>
 
 <section><div class="wrap">
   <h2>Seasons</h2>
   <div class="toolbar">
-    <div><label for="fEra">Era</label>
+    <div><label for="fEra">Coach</label>
       <select id="fEra"><option value="">All</option></select></div>
     <div><label for="fConf">Conference</label>
       <select id="fConf"><option value="">All</option></select></div>
@@ -88,9 +82,8 @@
   </div>
   <div class="scroll"><table class="data" id="seasonTable"></table></div>
   <p class="cap" id="seasonCap"></p>
-  <p class="cap">Percentiles are within the 27 seasons shown here, not nationally. Luck is actual wins
-     minus Pythagorean expectation at exponent 2.37; the Stoops-era total is deliberately not reported
-     anywhere in this project because it is not robust to the exponent.</p>
+  <p class="cap">SP+, FPI and Schedule are national ranks. EPA is expected points added per play, also shown as a rank.
+     "Expected wins" is what a team's points scored and allowed would predict, and "Luck" is actual wins minus that.</p>
 </div></section>
 
 <section id="games"><div class="wrap">
@@ -98,43 +91,22 @@
   <h2 id="gamesTitle">Games</h2>
   <div class="kpis" id="seasonKpis"></div>
   <div class="scroll"><table class="data" id="gameTable"></table></div>
-  <p class="cap">Site is the physical location, not the designated home team: the 2021 Tulane game is
-     coded home because a hurricane relocated it to Norman. Opponent rank is the AP rank at kickoff;
-     two were corrected against Oklahoma's own season articles and are noted in the audit trail.</p>
+  <p class="cap">The number before an opponent is its AP rank at kickoff. The 2021 Tulane game counts as home because a
+     hurricane moved it to Norman.</p>
 </div></section>
 
-<footer style="border-top:1px solid rgba(128,128,128,.35);margin-top:48px;padding:28px 0 44px">
-  <div class="wrap" style="font-size:13.5px;line-height:1.65">
-    <p style="margin:0 0 10px"><b>John Seals</b> — data analyst. Built with public data, confidence-tagged and reproducible.</p>
-    <p class="muted" style="margin:0">
-      <a href="https://github.com/johnthesooner/oklahoma-2026-cws-research">Source code and data</a> ·
-      <a href="https://github.com/johnthesooner/oklahoma-2026-cws-research/tree/main/transform">The dbt warehouse behind this page</a> ·
-      <a href="https://github.com/johnthesooner/oklahoma-2026-cws-research/blob/main/data/contradictions_log.csv">Contradictions log</a> ·
-      <a href="https://github.com/johnthesooner/oklahoma-2026-cws-research/blob/main/football/report/OKLAHOMA_FOOTBALL_ERAS_REPORT.md">Full report</a>
-    </p>
-  </div>
-</footer>
+<footer><div class="wrap">
+  <p>By <b>John Seals</b>, data analyst ·
+    <a href="https://www.linkedin.com/in/johnparkerseals/">LinkedIn</a> ·
+    <a href="https://github.com/johnthesooner/oklahoma-2026-cws-research">Code and data on GitHub</a> ·
+    <a href="https://github.com/johnthesooner/oklahoma-2026-cws-research/tree/main/transform">The dbt project behind this page</a></p>
+</div></footer>
 
 <script>
 (function(){
   var D=null, sortKey="season", sortDir=-1, gameSortKey="game_date", gameSortDir=1, activeSeason=null;
   var fmt=function(v,d){ return v===null||v===undefined||Number.isNaN(v) ? "—" : Number(v).toFixed(d); };
   var signed=function(v,d){ return v===null||v===undefined ? "—" : (v>0?"+":"")+Number(v).toFixed(d); };
-
-  function pct(values, v){                      // percentile within the shown set, higher = better
-    if(v===null||v===undefined) return null;
-    var xs=values.filter(function(x){return x!==null&&x!==undefined;});
-    if(!xs.length) return null;
-    var below=xs.filter(function(x){return x<v;}).length;
-    return Math.round(100*below/xs.length);
-  }
-  function rankPct(values, v){                  // for rank columns, lower is better
-    if(v===null||v===undefined) return null;
-    var xs=values.filter(function(x){return x!==null&&x!==undefined;});
-    if(!xs.length) return null;
-    var worse=xs.filter(function(x){return x>v;}).length;
-    return Math.round(100*worse/xs.length);
-  }
 
   function table(el, cols, rows, opts){
     opts=opts||{};
@@ -157,19 +129,19 @@
 
   function renderEras(){
     table(document.getElementById("eraTable"), [
-      {key:"era",title:"Era",render:function(r){return r.era;}},
+      {key:"era",title:"Coach",render:function(r){return r.era;}},
       {key:"seasons",title:"Seasons",num:1,render:function(r){return r.seasons;}},
       {key:"record",title:"Record",num:1,render:function(r){return r.wins+"-"+r.losses;}},
       {key:"win_pct",title:"Win %",num:1,render:function(r){return fmt(r.win_pct,3);}},
-      {key:"conf",title:"Conference",num:1,render:function(r){return r.conference_wins+"-"+r.conference_losses;}},
-      {key:"margin_per_game",title:"Margin/G",num:1,render:function(r){return signed(r.margin_per_game,1);}},
-      {key:"ranked",title:"vs AP-ranked",num:1,render:function(r){return r.wins_vs_ranked+"-"+r.losses_vs_ranked;}},
-      {key:"top10",title:"vs top-10",num:1,render:function(r){return r.wins_vs_top10+"-"+r.losses_vs_top10;}},
-      {key:"bowls",title:"Bowls + CFP",num:1,render:function(r){return r.bowl_wins+"-"+r.bowl_losses;}},
+      {key:"conf",title:"Conference record",num:1,render:function(r){return r.conference_wins+"-"+r.conference_losses;}},
+      {key:"margin_per_game",title:"Margin per game",num:1,render:function(r){return signed(r.margin_per_game,1);}},
+      {key:"ranked",title:"Against ranked teams",num:1,render:function(r){return r.wins_vs_ranked+"-"+r.losses_vs_ranked;}},
+      {key:"top10",title:"Against top 10",num:1,render:function(r){return r.wins_vs_top10+"-"+r.losses_vs_top10;}},
+      {key:"bowls",title:"Bowls and playoff",num:1,render:function(r){return r.bowl_wins+"-"+r.bowl_losses;}},
       {key:"post",title:"All postseason",num:1,render:function(r){return r.postseason_wins+"-"+r.postseason_losses;}},
-      {key:"onescore",title:"One-score",num:1,render:function(r){return r.one_score_wins+"-"+r.one_score_losses;}},
-      {key:"conference_titles",title:"Titles",num:1,render:function(r){return r.conference_titles;}},
-      {key:"ap_top10_finishes",title:"AP top-10",num:1,render:function(r){return r.ap_top10_finishes;}}
+      {key:"onescore",title:"One-score games",num:1,render:function(r){return r.one_score_wins+"-"+r.one_score_losses;}},
+      {key:"conference_titles",title:"Conference titles",num:1,render:function(r){return r.conference_titles;}},
+      {key:"ap_top10_finishes",title:"AP top-10 finishes",num:1,render:function(r){return r.ap_top10_finishes;}}
     ], D.eras, {});
   }
 
@@ -198,25 +170,19 @@
       if(y===null||y===undefined) return -1;
       return x<y? -sortDir : x>y? sortDir : 0;
     });
-    var mp=rows.map(function(r){return r.margin_per_game;}),
-        sp=rows.map(function(r){return r.sp_plus_rank;});
     table(document.getElementById("seasonTable"), [
       {key:"season",title:"Season",num:1,render:function(r){return r.season;}},
-      {key:"era",title:"Era",render:function(r){return r.era;}},
+      {key:"era",title:"Coach",render:function(r){return r.era;}},
       {key:"conference",title:"Conf",render:function(r){return r.conference;}},
       {key:"wins",title:"Record",num:1,render:function(r){
         return "<span class='"+(r.wins>r.losses?"win":"loss")+"'>"+r.wins+"-"+r.losses+"</span>";}},
-      {key:"margin_per_game",title:"Margin/G",num:1,render:function(r){
-        var p=pct(mp,r.margin_per_game);
-        return signed(r.margin_per_game,1)+" <span class='pct'>"+(p===null?"":p+"th")+"</span>";}},
-      {key:"sp_plus_rank",title:"SP+",num:1,render:function(r){
-        var p=rankPct(sp,r.sp_plus_rank);
-        return (r.sp_plus_rank||"—")+" <span class='pct'>"+(p===null?"":p+"th")+"</span>";}},
+      {key:"margin_per_game",title:"Margin per game",num:1,render:function(r){return signed(r.margin_per_game,1);}},
+      {key:"sp_plus_rank",title:"SP+",num:1,render:function(r){return r.sp_plus_rank||"—";}},
       {key:"fpi_rank",title:"FPI",num:1,render:function(r){return r.fpi_rank||"—";}},
       {key:"strength_of_schedule_rank",title:"Schedule",num:1,render:function(r){return r.strength_of_schedule_rank||"—";}},
-      {key:"offense_epa_rank",title:"EPA off",num:1,render:function(r){return r.offense_epa_rank||"—";}},
-      {key:"defense_epa_rank",title:"EPA def",num:1,render:function(r){return r.defense_epa_rank||"—";}},
-      {key:"pythagorean_wins",title:"Pythag W",num:1,render:function(r){return fmt(r.pythagorean_wins,1);}},
+      {key:"offense_epa_rank",title:"EPA offense",num:1,render:function(r){return r.offense_epa_rank||"—";}},
+      {key:"defense_epa_rank",title:"EPA defense",num:1,render:function(r){return r.defense_epa_rank||"—";}},
+      {key:"pythagorean_wins",title:"Expected wins",num:1,render:function(r){return fmt(r.pythagorean_wins,1);}},
       {key:"luck_wins",title:"Luck",num:1,render:function(r){return signed(r.luck_wins,1);}},
       {key:"ap_final_rank",title:"AP final",num:1,render:function(r){return r.ap_final_rank||"NR";}}
     ], rows, {sortKey:sortKey, sortDir:sortDir, clickable:true, onSort:function(k){
@@ -226,7 +192,7 @@
     var w=rows.reduce(function(a,r){return a+r.wins;},0), l=rows.reduce(function(a,r){return a+r.losses;},0);
     document.getElementById("seasonCap").textContent =
       rows.length+" of "+D.seasons.length+" seasons · "+w+"-"+l+
-      (w+l? " ("+(w/(w+l)).toFixed(3)+")":"")+" · click a row for its games · click any header to sort";
+      (w+l? " ("+(w/(w+l)).toFixed(3)+")":"")+". Click a row for its games, or a heading to sort.";
   }
 
   function selectSeason(s){
@@ -251,9 +217,9 @@
     var k=document.getElementById("seasonKpis");
     if(activeSeason){
       var s=D.seasons.filter(function(x){return x.season===activeSeason;})[0];
-      k.innerHTML=[["Record",s.wins+"-"+s.losses],["Margin/game",signed(s.margin_per_game,1)],
+      k.innerHTML=[["Record",s.wins+"-"+s.losses],["Margin per game",signed(s.margin_per_game,1)],
         ["SP+ rank",s.sp_plus_rank||"—"],["Schedule rank",s.strength_of_schedule_rank||"—"],
-        ["Luck (W − Pythag)",signed(s.luck_wins,1)],["AP final",s.ap_final_rank||"NR"]
+        ["Luck",signed(s.luck_wins,1)],["AP final",s.ap_final_rank||"NR"]
       ].map(function(p){return "<div class='kpi'><div class='v'>"+p[1]+"</div><div class='l'>"+p[0]+"</div></div>";}).join("");
     } else { k.innerHTML=""; }
 
@@ -307,7 +273,7 @@
     return r.json();
   }).then(init).catch(function(e){
     document.getElementById("seasonCap").textContent =
-      "Could not load data/explorer.json ("+e.message+"). Run `make dbt && make site` to generate it.";
+      "Could not load data/explorer.json ("+e.message+"). Run `make dbt` to generate it.";
   });
 })();
 </script>
