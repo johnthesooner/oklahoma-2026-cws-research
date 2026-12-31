@@ -39,11 +39,9 @@ jobs:
       - name: Football offline tests
         run: python -m pytest football/tests -q
 
+      # The same command the README gives, so a broken README step fails here.
       - name: Build dbt warehouse and run its data tests
-        run: |
-          cd transform
-          DBT_PROFILES_DIR=. dbt deps --quiet
-          DBT_PROFILES_DIR=. dbt build
+        run: make dbt
 
       - name: Run the baseball build (validate -> charts -> manifest)
         run: python baseball/scripts/build_report_assets.py
