@@ -1,8 +1,7 @@
 PYTHON ?= python3
-# dbt runs through the same interpreter as everything else, so a virtualenv works
-# without dbt being on PATH:  make dbt PYTHON=.venv/bin/python
-# abspath so the recipe still resolves after `cd transform`
-DBT ?= $(abspath $(PYTHON)) -m dbt.cli.main
+# dbt runs through the same interpreter as everything else. A path such as .venv/bin/python is
+# made absolute so it still works after `cd transform`. A bare name such as python3 is left for PATH.
+DBT ?= $(if $(findstring /,$(PYTHON)),$(abspath $(PYTHON)),$(PYTHON)) -m dbt.cli.main
 
 .DEFAULT_GOAL := help
 .PHONY: help install validate charts build softball championships dbt dbt-docs football football-2026 football-pbp football-data football-data-check football-crosscheck test social site all clean
